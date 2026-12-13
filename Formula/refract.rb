@@ -3,7 +3,7 @@ class Refract < Formula
   homepage "https://github.com/CerebralCoding/refract"
   url "https://github.com/CerebralCoding/refract/releases/download/v0.1.0-experimental/refract-v0.1.0-experimental-macos-arm64.tar.gz"
   version "0.1.0-experimental"
-  sha256 "0000000000000000000000000000000000000000000000000000000000000000"
+  sha256 "98beee3a5d3583e0baa565b28c1b54f1fd45b77ebf3037a067fdb96915e0c3e8"
   license "Apache-2.0"
 
   depends_on arch: :arm64
