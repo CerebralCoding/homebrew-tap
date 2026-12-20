@@ -1,9 +1,9 @@
 class Refract < Formula
   desc "Hardware-native Zig + Metal 4 inference engine for Apple Silicon"
   homepage "https://github.com/CerebralCoding/refract"
-  url "https://github.com/CerebralCoding/refract/releases/download/v0.5.5-experimental/refract-v0.5.5-experimental-macos-arm64.tar.gz"
-  version "0.5.5-experimental"
-  sha256 "c813fd2b6f34a671f1dddd6ba2309348093a57067a9284200379b21223afcbc2"
+  url "https://github.com/CerebralCoding/refract/releases/download/v0.5.6-experimental/refract-v0.5.6-experimental-macos-arm64.tar.gz"
+  version "0.5.6-experimental"
+  sha256 "0c81ee99e1d7824f8619118da019b99b951586d9b6bafd2037b5129365f045f6"
   license "Apache-2.0"
 
   depends_on arch: :arm64
